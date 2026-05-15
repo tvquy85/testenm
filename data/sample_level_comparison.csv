@@ -1,0 +1,11 @@
+confidence_class,paper_safe,prediction,sample_id,support_action_mismatch,system,technical_contradiction
+confident,True,Negative,AAPL_2020-02-19,False,cf_finflow,False
+diagnostic_only,False,Positive,AAPL_2020-08-20,False,cf_finflow,False
+diagnostic_only,False,Positive,ABBV_2020-02-19,False,cf_finflow,False
+low_confidence,True,Positive,PEP_2021-05-24,False,cf_finflow,False
+confident,True,Negative,WMT_2020-02-19,False,cf_finflow,False
+baseline,False,Unknown,AAPL_2020-02-19,False,schema_constrained_direct_prompt_baseline,False
+baseline,False,Unknown,ABBV_2020-02-19,False,schema_constrained_direct_prompt_baseline,True
+baseline,False,Unknown,WMT_2020-02-19,True,schema_constrained_direct_prompt_baseline,False
+baseline,True,Positive,AAPL_2020-08-20,False,schema_constrained_direct_prompt_baseline,False
+baseline,False,Unknown,PEP_2021-05-24,False,schema_constrained_direct_prompt_baseline,True
